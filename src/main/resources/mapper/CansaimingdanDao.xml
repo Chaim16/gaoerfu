@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.CansaimingdanDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.CansaimingdanEntity" id="cansaimingdanMap">
+        <result property="baomingbianhao" column="baomingbianhao"/>
+        <result property="saishimingcheng" column="saishimingcheng"/>
+        <result property="saishifengmian" column="saishifengmian"/>
+        <result property="saishishijian" column="saishishijian"/>
+        <result property="saishididian" column="saishididian"/>
+        <result property="baomingshijian" column="baomingshijian"/>
+        <result property="yonghuzhanghao" column="yonghuzhanghao"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="shoujihao" column="shoujihao"/>
+        <result property="huiyuandengji" column="huiyuandengji"/>
+        <result property="fabushijian" column="fabushijian"/>
+        <result property="cansaimingdan" column="cansaimingdan"/>
+        <result property="cansaibeizhu" column="cansaibeizhu"/>
+        <result property="zhuyishixiang" column="zhuyishixiang"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.CansaimingdanVO" >
+		SELECT * FROM cansaimingdan  cansaimingdan         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.CansaimingdanVO" >
+		SELECT  cansaimingdan.* FROM cansaimingdan  cansaimingdan 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.CansaimingdanView" >
+
+		SELECT  cansaimingdan.* FROM cansaimingdan  cansaimingdan 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.CansaimingdanView" >
+		SELECT * FROM cansaimingdan  cansaimingdan <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

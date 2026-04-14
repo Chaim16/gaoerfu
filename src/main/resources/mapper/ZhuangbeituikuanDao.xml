@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.ZhuangbeituikuanDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.ZhuangbeituikuanEntity" id="zhuangbeituikuanMap">
+        <result property="zhuangbeibianhao" column="zhuangbeibianhao"/>
+        <result property="zhuangbeimingcheng" column="zhuangbeimingcheng"/>
+        <result property="zhuangbeileixing" column="zhuangbeileixing"/>
+        <result property="zhuangbeitupian" column="zhuangbeitupian"/>
+        <result property="zhuangbeiguige" column="zhuangbeiguige"/>
+        <result property="zhuangbeijiage" column="zhuangbeijiage"/>
+        <result property="kucunshuliang" column="kucunshuliang"/>
+        <result property="jifenyue" column="jifenyue"/>
+        <result property="zongfeiyong" column="zongfeiyong"/>
+        <result property="goumaishijian" column="goumaishijian"/>
+        <result property="yonghuzhanghao" column="yonghuzhanghao"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="shoujihao" column="shoujihao"/>
+        <result property="huiyuandengji" column="huiyuandengji"/>
+        <result property="yonghujifen" column="yonghujifen"/>
+        <result property="tuikuanshijian" column="tuikuanshijian"/>
+        <result property="tuikuanyuanyin" column="tuikuanyuanyin"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.ZhuangbeituikuanVO" >
+		SELECT * FROM zhuangbeituikuan  zhuangbeituikuan         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.ZhuangbeituikuanVO" >
+		SELECT  zhuangbeituikuan.* FROM zhuangbeituikuan  zhuangbeituikuan 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.ZhuangbeituikuanView" >
+
+		SELECT  zhuangbeituikuan.* FROM zhuangbeituikuan  zhuangbeituikuan 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.ZhuangbeituikuanView" >
+		SELECT * FROM zhuangbeituikuan  zhuangbeituikuan <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

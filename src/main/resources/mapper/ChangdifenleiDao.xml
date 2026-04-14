@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.ChangdifenleiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.ChangdifenleiEntity" id="changdifenleiMap">
+        <result property="changdifenlei" column="changdifenlei"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.ChangdifenleiVO" >
+		SELECT * FROM changdifenlei  changdifenlei         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.ChangdifenleiVO" >
+		SELECT  changdifenlei.* FROM changdifenlei  changdifenlei 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.ChangdifenleiView" >
+
+		SELECT  changdifenlei.* FROM changdifenlei  changdifenlei 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.ChangdifenleiView" >
+		SELECT * FROM changdifenlei  changdifenlei <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.ZhuangbeixinxiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.ZhuangbeixinxiEntity" id="zhuangbeixinxiMap">
+        <result property="zhuangbeibianhao" column="zhuangbeibianhao"/>
+        <result property="zhuangbeimingcheng" column="zhuangbeimingcheng"/>
+        <result property="zhuangbeileixing" column="zhuangbeileixing"/>
+        <result property="zhuangbeitupian" column="zhuangbeitupian"/>
+        <result property="zhuangbeiguige" column="zhuangbeiguige"/>
+        <result property="zhuangbeijiage" column="zhuangbeijiage"/>
+        <result property="zulinjiage" column="zulinjiage"/>
+        <result property="kucunshuliang" column="kucunshuliang"/>
+        <result property="zhuyishixiang" column="zhuyishixiang"/>
+        <result property="zhuangbeixiangqing" column="zhuangbeixiangqing"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="totalscore" column="totalscore"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.ZhuangbeixinxiVO" >
+		SELECT * FROM zhuangbeixinxi  zhuangbeixinxi         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.ZhuangbeixinxiVO" >
+		SELECT  zhuangbeixinxi.* FROM zhuangbeixinxi  zhuangbeixinxi 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.ZhuangbeixinxiView" >
+
+		SELECT  zhuangbeixinxi.* FROM zhuangbeixinxi  zhuangbeixinxi 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.ZhuangbeixinxiView" >
+		SELECT * FROM zhuangbeixinxi  zhuangbeixinxi <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

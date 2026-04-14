@@ -1,0 +1,938 @@
+{
+	"pages": [ {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	},{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#27357C",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#FFFFFF",
+			"navigationBarTextStyle": "black",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	,{
+		"path": "pages/yonghu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	},{
+		"path": "pages/yonghu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	}
+	,{
+		"path": "pages/yonghu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	}
+	,{
+		"path": "pages/jiaolian/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "教练"
+		}
+	},{
+		"path": "pages/jiaolian/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "教练"
+		}
+	}
+	,{
+		"path": "pages/jiaolian/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "教练"
+		}
+	}
+	,{
+		"path": "pages/kechengleixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程类型"
+		}
+	},{
+		"path": "pages/kechengleixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程类型"
+		}
+	}
+	,{
+		"path": "pages/kechengleixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程类型"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeileixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备类型"
+		}
+	},{
+		"path": "pages/zhuangbeileixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备类型"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeileixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备类型"
+		}
+	}
+	,{
+		"path": "pages/changdifenlei/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地分类"
+		}
+	},{
+		"path": "pages/changdifenlei/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地分类"
+		}
+	}
+	,{
+		"path": "pages/changdifenlei/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地分类"
+		}
+	}
+	,{
+		"path": "pages/changdixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息"
+		}
+	},{
+		"path": "pages/changdixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息"
+		}
+	}
+	,{
+		"path": "pages/changdixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息"
+		}
+	},{
+		"path": "pages/zhuangbeixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息"
+		}
+	}
+	,{
+		"path": "pages/kechengxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息"
+		}
+	},{
+		"path": "pages/kechengxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息"
+		}
+	}
+	,{
+		"path": "pages/kechengxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息"
+		}
+	}
+	,{
+		"path": "pages/huiyuandengjitixi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "会员等级体系"
+		}
+	},{
+		"path": "pages/huiyuandengjitixi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "会员等级体系"
+		}
+	}
+	,{
+		"path": "pages/huiyuandengjitixi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "会员等级体系"
+		}
+	}
+	,{
+		"path": "pages/saishixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息"
+		}
+	},{
+		"path": "pages/saishixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息"
+		}
+	}
+	,{
+		"path": "pages/saishixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息"
+		}
+	}
+	,{
+		"path": "pages/changdiyuyue/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地预约"
+		}
+	},{
+		"path": "pages/changdiyuyue/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地预约"
+		}
+	}
+	,{
+		"path": "pages/changdiyuyue/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地预约"
+		}
+	}
+	,{
+		"path": "pages/changdiquxiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地取消"
+		}
+	},{
+		"path": "pages/changdiquxiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地取消"
+		}
+	}
+	,{
+		"path": "pages/changdiquxiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地取消"
+		}
+	}
+	,{
+		"path": "pages/kechengyuyue/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程预约"
+		}
+	},{
+		"path": "pages/kechengyuyue/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程预约"
+		}
+	}
+	,{
+		"path": "pages/kechengyuyue/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程预约"
+		}
+	}
+	,{
+		"path": "pages/kechengquxiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程取消"
+		}
+	},{
+		"path": "pages/kechengquxiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程取消"
+		}
+	}
+	,{
+		"path": "pages/kechengquxiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程取消"
+		}
+	}
+	,{
+		"path": "pages/changdituikuan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地退款"
+		}
+	},{
+		"path": "pages/changdituikuan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地退款"
+		}
+	}
+	,{
+		"path": "pages/changdituikuan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地退款"
+		}
+	}
+	,{
+		"path": "pages/kechengtuikuan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程退款"
+		}
+	},{
+		"path": "pages/kechengtuikuan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程退款"
+		}
+	}
+	,{
+		"path": "pages/kechengtuikuan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程退款"
+		}
+	}
+	,{
+		"path": "pages/saishibaoming/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事报名"
+		}
+	},{
+		"path": "pages/saishibaoming/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事报名"
+		}
+	}
+	,{
+		"path": "pages/saishibaoming/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事报名"
+		}
+	}
+	,{
+		"path": "pages/saishiquxiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事取消"
+		}
+	},{
+		"path": "pages/saishiquxiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事取消"
+		}
+	}
+	,{
+		"path": "pages/saishiquxiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事取消"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeidingdan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备订单"
+		}
+	},{
+		"path": "pages/zhuangbeidingdan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备订单"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeidingdan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备订单"
+		}
+	}
+	,{
+		"path": "pages/zujiedingdan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借订单"
+		}
+	},{
+		"path": "pages/zujiedingdan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借订单"
+		}
+	}
+	,{
+		"path": "pages/zujiedingdan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借订单"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeiquxiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备取消"
+		}
+	},{
+		"path": "pages/zhuangbeiquxiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备取消"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeiquxiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备取消"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeituikuan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备退款"
+		}
+	},{
+		"path": "pages/zhuangbeituikuan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备退款"
+		}
+	}
+	,{
+		"path": "pages/zhuangbeituikuan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备退款"
+		}
+	}
+	,{
+		"path": "pages/zujiequxiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借取消"
+		}
+	},{
+		"path": "pages/zujiequxiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借取消"
+		}
+	}
+	,{
+		"path": "pages/zujiequxiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借取消"
+		}
+	}
+	,{
+		"path": "pages/zujietuikuan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借退款"
+		}
+	},{
+		"path": "pages/zujietuikuan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借退款"
+		}
+	}
+	,{
+		"path": "pages/zujietuikuan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借退款"
+		}
+	}
+	,{
+		"path": "pages/cansaimingdan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "参赛名单"
+		}
+	},{
+		"path": "pages/cansaimingdan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "参赛名单"
+		}
+	}
+	,{
+		"path": "pages/cansaimingdan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "参赛名单"
+		}
+	}
+	,{
+		"path": "pages/saishihuojiang/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事获奖"
+		}
+	},{
+		"path": "pages/saishihuojiang/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事获奖"
+		}
+	}
+	,{
+		"path": "pages/saishihuojiang/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事获奖"
+		}
+	}
+	,{
+		"path": "pages/paibanxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	},{
+		"path": "pages/paibanxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	}
+	,{
+		"path": "pages/paibanxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	}
+	,{
+		"path": "pages/diaobanshenqing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "调班申请"
+		}
+	},{
+		"path": "pages/diaobanshenqing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "调班申请"
+		}
+	}
+	,{
+		"path": "pages/diaobanshenqing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "调班申请"
+		}
+	}
+	,{
+		"path": "pages/shenqinghuiyuanshengji/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "申请会员升级"
+		}
+	},{
+		"path": "pages/shenqinghuiyuanshengji/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "申请会员升级"
+		}
+	}
+	,{
+		"path": "pages/shenqinghuiyuanshengji/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "申请会员升级"
+		}
+	}
+	,{
+		"path": "pages/zujieguihai/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借归还"
+		}
+	},{
+		"path": "pages/zujieguihai/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借归还"
+		}
+	}
+	,{
+		"path": "pages/zujieguihai/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "租借归还"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/users/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	},{
+		"path": "pages/users/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/users/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/discusschangdixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息评论"
+		}
+	},{
+		"path": "pages/discusschangdixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusschangdixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "场地信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusszhuangbeixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息评论"
+		}
+	},{
+		"path": "pages/discusszhuangbeixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusszhuangbeixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "装备信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusskechengxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息评论"
+		}
+	},{
+		"path": "pages/discusskechengxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusskechengxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "课程信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusssaishixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息评论"
+		}
+	},{
+		"path": "pages/discusssaishixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息评论"
+		}
+	}
+	,{
+		"path": "pages/discusssaishixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "赛事信息评论"
+		}
+	}
+	, {
+		"path": "pages/pay-confirm/pay-confirm",
+		"style": {
+			"navigationBarTitleText": "确认支付"
+		}
+	}
+	,{
+		"path": "common/linkOthers/linkOthers",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "基于SpringBoot的高尔夫球场管理系统的设计与实现",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#E4E4E4",
+		"selectedColor": "#AFF3F5",
+		"borderStyle": "white",
+		"backgroundColor": "#219BE8",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "首页"
+			}
+			
+
+			,{
+				"pagePath": "pages/changdixinxi/list",
+				"iconPath": "/static/tabs/icon1.png",
+				"selectedIconPath": "/static/tabs/icon1_act.png",
+				"text": "场地信息"
+			}
+			,{
+				"pagePath": "pages/zhuangbeixinxi/list",
+				"iconPath": "/static/tabs/icon2.png",
+				"selectedIconPath": "/static/tabs/icon2_act.png",
+				"text": "装备信息"
+			}
+			,{
+				"pagePath": "pages/kechengxinxi/list",
+				"iconPath": "/static/tabs/icon3.png",
+				"selectedIconPath": "/static/tabs/icon3_act.png",
+				"text": "课程信息"
+			}
+
+
+
+
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+}

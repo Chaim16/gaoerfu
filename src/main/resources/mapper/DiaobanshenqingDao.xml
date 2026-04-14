@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.DiaobanshenqingDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.DiaobanshenqingEntity" id="diaobanshenqingMap">
+        <result property="jiaoliangonghao" column="jiaoliangonghao"/>
+        <result property="jiaolianxingming" column="jiaolianxingming"/>
+        <result property="riqi" column="riqi"/>
+        <result property="paibanshijianduan" column="paibanshijianduan"/>
+        <result property="shenqingshijian" column="shenqingshijian"/>
+        <result property="diaobanriqi" column="diaobanriqi"/>
+        <result property="diaobanyuyue" column="diaobanyuyue"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.DiaobanshenqingVO" >
+		SELECT * FROM diaobanshenqing  diaobanshenqing         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.DiaobanshenqingVO" >
+		SELECT  diaobanshenqing.* FROM diaobanshenqing  diaobanshenqing 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.DiaobanshenqingView" >
+
+		SELECT  diaobanshenqing.* FROM diaobanshenqing  diaobanshenqing 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.DiaobanshenqingView" >
+		SELECT * FROM diaobanshenqing  diaobanshenqing <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.SaishihuojiangDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.SaishihuojiangEntity" id="saishihuojiangMap">
+        <result property="saishimingcheng" column="saishimingcheng"/>
+        <result property="saishifengmian" column="saishifengmian"/>
+        <result property="saishishijian" column="saishishijian"/>
+        <result property="saishididian" column="saishididian"/>
+        <result property="gengxinshijian" column="gengxinshijian"/>
+        <result property="huojiangrenxingming" column="huojiangrenxingming"/>
+        <result property="huodejiangxiang" column="huodejiangxiang"/>
+        <result property="huojiangmingdan" column="huojiangmingdan"/>
+        <result property="huojianggongshi" column="huojianggongshi"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.SaishihuojiangVO" >
+		SELECT * FROM saishihuojiang  saishihuojiang         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.SaishihuojiangVO" >
+		SELECT  saishihuojiang.* FROM saishihuojiang  saishihuojiang 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.SaishihuojiangView" >
+
+		SELECT  saishihuojiang.* FROM saishihuojiang  saishihuojiang 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.SaishihuojiangView" >
+		SELECT * FROM saishihuojiang  saishihuojiang <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

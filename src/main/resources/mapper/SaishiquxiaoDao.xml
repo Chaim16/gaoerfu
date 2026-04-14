@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.SaishiquxiaoDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.SaishiquxiaoEntity" id="saishiquxiaoMap">
+        <result property="baomingbianhao" column="baomingbianhao"/>
+        <result property="saishimingcheng" column="saishimingcheng"/>
+        <result property="saishifengmian" column="saishifengmian"/>
+        <result property="saishishijian" column="saishishijian"/>
+        <result property="saishididian" column="saishididian"/>
+        <result property="baomingfei" column="baomingfei"/>
+        <result property="jifenyue" column="jifenyue"/>
+        <result property="baomingrenshu" column="baomingrenshu"/>
+        <result property="zongfeiyong" column="zongfeiyong"/>
+        <result property="baomingshijian" column="baomingshijian"/>
+        <result property="yonghuzhanghao" column="yonghuzhanghao"/>
+        <result property="yonghuxingming" column="yonghuxingming"/>
+        <result property="shoujihao" column="shoujihao"/>
+        <result property="huiyuandengji" column="huiyuandengji"/>
+        <result property="quxiaoshijian" column="quxiaoshijian"/>
+        <result property="quxiaoyuanyin" column="quxiaoyuanyin"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.SaishiquxiaoVO" >
+		SELECT * FROM saishiquxiao  saishiquxiao         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.SaishiquxiaoVO" >
+		SELECT  saishiquxiao.* FROM saishiquxiao  saishiquxiao 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.SaishiquxiaoView" >
+
+		SELECT  saishiquxiao.* FROM saishiquxiao  saishiquxiao 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.SaishiquxiaoView" >
+		SELECT * FROM saishiquxiao  saishiquxiao <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

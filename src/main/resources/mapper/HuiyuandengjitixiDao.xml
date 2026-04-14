@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.HuiyuandengjitixiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.HuiyuandengjitixiEntity" id="huiyuandengjitixiMap">
+        <result property="huiyuandengji" column="huiyuandengji"/>
+        <result property="fengmian" column="fengmian"/>
+        <result property="jifenguize" column="jifenguize"/>
+        <result property="youhuizhengce" column="youhuizhengce"/>
+        <result property="huiyuanxiangqing" column="huiyuanxiangqing"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.HuiyuandengjitixiVO" >
+		SELECT * FROM huiyuandengjitixi  huiyuandengjitixi         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.HuiyuandengjitixiVO" >
+		SELECT  huiyuandengjitixi.* FROM huiyuandengjitixi  huiyuandengjitixi 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.HuiyuandengjitixiView" >
+
+		SELECT  huiyuandengjitixi.* FROM huiyuandengjitixi  huiyuandengjitixi 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.HuiyuandengjitixiView" >
+		SELECT * FROM huiyuandengjitixi  huiyuandengjitixi <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
